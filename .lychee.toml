@@ -1,0 +1,12 @@
+# Link checker settings (https://lychee.cli.rs)
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+max_concurrency = 8
+accept = ["200..=299", "403", "429"]
+user_agent = "Mozilla/5.0 (compatible; awesome-local-ai link check; +https://github.com/samedayai/awesome-local-ai)"
+exclude = [
+  "^https://github\\.com/samedayai/awesome-local-ai/actions",
+  "^https://(www\\.)?reddit\\.com",
+]
+exclude_path = [".github"]
