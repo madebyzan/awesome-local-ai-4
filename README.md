@@ -134,6 +134,7 @@ Editor and terminal assistants you can point at a local model (via Ollama, llama
 ## Hardware guides
 
 - [Can my PC run AI?](https://samedayai.co/tools/can-my-pc-run-ai?utm_source=github&utm_medium=awesome&utm_campaign=awesome-local-ai) - Free checker: pick your GPU or Mac and see which models run, with download sizes and estimated speed. ([open source](https://github.com/samedayai/can-my-pc-run-ai))
+- [llmfit](https://github.com/AlexsJones/llmfit) - Command-line tool that reads your CPU, RAM and GPU and ranks hundreds of models by fit and speed on your machine, with an option to benchmark real speeds. For people comfortable with a terminal.
 - [GPU AI specs](https://github.com/samedayai/gpu-ai-specs) - VRAM and memory bandwidth for consumer GPUs and Apple Silicon as JSON and CSV.
 - [Performance of llama.cpp on Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167) - Community benchmark thread comparing every M-series chip.
 - [AI API pricing](https://github.com/samedayai/ai-api-pricing) - When local isn't enough: what the cloud APIs cost, with sources.
