@@ -35,6 +35,7 @@ Point-and-click apps: download, pick a model, chat. No terminal needed.
 
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - Desktop app for chatting with your own documents (PDFs, notes, websites) using local or cloud models.
 - [Jan](https://github.com/janhq/jan) - Open-source ChatGPT-style app that runs models 100% offline, with a built-in model hub.
+- [Knovum](https://github.com/madebyzan/knovum) - Knowledge workspace that transcribes recordings, OCRs scans and indexes notes on your machine, then answers with citations to the exact page, paragraph or timestamp; macOS and Windows only, answers need a model you configure (a local Ollama endpoint works), and release builds send one anonymous app-start event per day unless you switch it off in Settings.
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - One-file program for running GGUF models with a chat and story-writing interface; popular for creative writing.
 - [LM Studio](https://lmstudio.ai) - Polished free app for Windows, Mac and Linux: search Hugging Face, download a model and chat. Not open source, but [its CLI is](https://github.com/lmstudio-ai/lms).
 - [Pinokio](https://github.com/pinokiocomputer/pinokio) - One-click installer and launcher for many open-source AI apps, so you skip the setup steps.
